@@ -2,9 +2,9 @@
 
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:chatra/constraints/constraints.dart';
-import 'package:chatra/helper/auth_services.dart';
-import 'package:chatra/helper/chat_services.dart';
-import 'package:chatra/helper/my_date_util.dart';
+import 'package:chatra/helper/services/auth_services.dart';
+import 'package:chatra/helper/services/chat_services.dart';
+import 'package:chatra/helper/utils/my_date_util.dart';
 import 'package:chatra/model/msg_model.dart';
 import 'package:chatra/model/users.dart';
 import 'package:chatra/screens%20/chat_screen.dart';

@@ -1,13 +1,13 @@
-// ignore_for_file: unused_field
+// ignore_for_file: unused_field, deprecated_member_use
 
 import 'dart:io';
 
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:chatra/constraints/colors.dart';
 import 'package:chatra/constraints/constraints.dart';
-import 'package:chatra/helper/auth_services.dart';
-import 'package:chatra/helper/chat_services.dart';
-import 'package:chatra/helper/my_date_util.dart';
+import 'package:chatra/helper/services/auth_services.dart';
+import 'package:chatra/helper/services/chat_services.dart';
+import 'package:chatra/helper/utils/my_date_util.dart';
 import 'package:chatra/model/msg_model.dart';
 import 'package:flutter/material.dart';
 import 'package:video_player/video_player.dart';

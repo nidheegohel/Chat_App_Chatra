@@ -7,8 +7,8 @@ import 'dart:io';
 
 import 'package:chatra/constraints/colors.dart';
 import 'package:chatra/constraints/constraints.dart';
-import 'package:chatra/helper/auth_services.dart';
-import 'package:chatra/helper/dialogs.dart';
+import 'package:chatra/helper/services/auth_services.dart';
+import 'package:chatra/helper/utils/dialogs.dart';
 import 'package:chatra/screens%20/home_screen.dart';
 
 import 'package:firebase_auth/firebase_auth.dart';

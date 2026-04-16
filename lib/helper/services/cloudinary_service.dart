@@ -28,11 +28,11 @@ class CloudinaryService {
       if (response.statusCode == 200) {
         return jsonData['secure_url'];
       } else {
-        print("Upload failed: $resString");
+        // print("Upload failed: $resString");
         return null;
       }
     } catch (e) {
-      print("Upload error: $e");
+      // print("Upload error: $e");
       return null;
     }
   }

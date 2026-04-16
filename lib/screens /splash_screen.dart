@@ -1,7 +1,7 @@
 // ignore_for_file: use_build_context_synchronously, dead_code, unnecessary_null_comparison
 
 import 'package:chatra/constraints/constraints.dart';
-import 'package:chatra/helper/auth_services.dart';
+import 'package:chatra/helper/services/auth_services.dart';
 import 'package:chatra/screens%20/login_screen.dart';
 import 'package:chatra/screens%20/home_screen.dart';
 import 'package:flutter/material.dart';

@@ -1,4 +1,4 @@
-import 'package:chatra/helper/auth_services.dart';
+import 'package:chatra/helper/services/auth_services.dart';
 import 'package:chatra/model/msg_model.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:chatra/model/users.dart';

@@ -1,9 +1,9 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:chatra/Widgets/msg_box.dart';
+import 'package:chatra/widgets/msg_box.dart';
 import 'package:chatra/constraints/colors.dart';
-import 'package:chatra/helper/auth_services.dart';
-import 'package:chatra/helper/chat_controller.dart';
-import 'package:chatra/helper/chat_services.dart';
+import 'package:chatra/helper/services/auth_services.dart';
+import 'package:chatra/helper/controller/chat_controller.dart';
+import 'package:chatra/helper/services/chat_services.dart';
 import 'package:chatra/model/msg_model.dart';
 import 'package:chatra/model/users.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';

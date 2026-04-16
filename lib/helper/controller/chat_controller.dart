@@ -1,6 +1,6 @@
 import 'dart:io';
-import 'package:chatra/helper/chat_services.dart';
-import 'package:chatra/helper/storage_services.dart';
+import 'package:chatra/helper/services/chat_services.dart';
+import 'package:chatra/helper/services/storage_services.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:file_picker/file_picker.dart';

@@ -1,8 +1,10 @@
-import 'package:chatra/Widgets/chat_user_card.dart';
+// ignore_for_file: deprecated_member_use
+
+import 'package:chatra/widgets/chat_user_card.dart';
 // ignore_for_file: use_build_context_synchronously
 
-import 'package:chatra/helper/auth_services.dart';
-import 'package:chatra/helper/chat_services.dart';
+import 'package:chatra/helper/services/auth_services.dart';
+import 'package:chatra/helper/services/chat_services.dart';
 import 'package:chatra/model/users.dart';
 import 'package:chatra/screens%20/profile_screen.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
