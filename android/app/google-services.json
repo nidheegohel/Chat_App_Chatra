@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "790473264398",
+    "project_id": "chatra-630f3",
+    "storage_bucket": "chatra-630f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:790473264398:android:a993990aeda7498da51b5f",
+        "android_client_info": {
+          "package_name": "com.example.chatra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "790473264398-3k8fht2ohkqsvbsfvtr9qvptashc9rb6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chatra",
+            "certificate_hash": "f22f64ebd547897832e6daf2e19f3fa3b4818ffe"
+          }
+        },
+        {
+          "client_id": "790473264398-4sp2ri7a3serskcpmgkd6pr9u4354lhp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEFd2swwVhwzehyi3JD99LQSLnzQqCchU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "790473264398-4sp2ri7a3serskcpmgkd6pr9u4354lhp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
